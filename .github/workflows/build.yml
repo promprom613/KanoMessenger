@@ -1,0 +1,16 @@
+name: Build Debug APK
+on: [workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - run: chmod +x gradlew && ./gradlew assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: KanoMessenger-debug
+          path: app/build/outputs/apk/debug/*.apkyou know what ,cancel it,give me a full copy-paste for a new chat ,imagine you're in his place to know exactly what to need,to continue the project with all the latest edits
