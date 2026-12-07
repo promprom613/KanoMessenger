@@ -13,4 +13,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: KanoMessenger-debug
-          path: app/build/outputs/apk/debug/*.apkyou know what ,cancel it,give me a full copy-paste for a new chat ,imagine you're in his place to know exactly what to need,to continue the project with all the latest edits
+          path: "**/build/outputs/apk/**/*.apk"
